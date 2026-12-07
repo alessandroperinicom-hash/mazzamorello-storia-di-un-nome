@@ -1,0 +1,5 @@
+/_rinvii/
+/.quarto/
+/_book/
+
+**/*.quarto_ipynb

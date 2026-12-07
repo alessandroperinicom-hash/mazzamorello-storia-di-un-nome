@@ -1,0 +1,127 @@
+# _quarto.yml del volume: fusione dei sei frammenti di deposito
+# (_quarto_frontespizio.yml, _quarto_premessa.yml, _quarto_sezione_Z.yml,
+#  _quarto_sezione_M.yml, _quarto_sezione_C.yml, _quarto_apparati.yml).
+# La parte «Appendici» segue l'ordine per tipo di _quarto_apparati.yml (N2 a),
+# che sostituisce le voci «Appendici» dei tre frammenti di sezione.
+
+project:
+  type: book
+  # Il libro compilato va in docs/, da dove GitHub Pages lo pubblica (ramo main, cartella /docs)
+  output-dir: docs
+  # I caratteri del sito (v. fonts.css), copiati così come sono nella cartella del sito
+  resources:
+    - fonts/
+    # file vuoto che dice a GitHub Pages di pubblicare il sito così com'è
+    - .nojekyll
+  # Prima di ogni compilazione: etichette delle note uniche in tutto il volume (per l'ePub)
+  pre-render: prepara_note.ts
+
+lang: it
+language:
+  title-block-author-single: "Autore"
+  title-block-published: "Data"
+
+book:
+  # Il titolo è in corsivo per il foglio di stile (h1.title); scritto «*Mazzamorello*»
+  # andrebbe in tondo (regola h1 em) e gli asterischi comparirebbero nel titolo della scheda del browser.
+  title: "Mazzamorello"
+  subtitle: "Storia di un nome, o di un viaggio fantastico (1279-2026)"
+  author: "el Sprevéngul"
+  # Nel sito la data appare come «dicembre 2026» (date-format in format: html); è quella del deposito: da aggiornare
+  # a ogni nuova versione, come la versione nel colophon.
+  date: 2026-12-07
+  output-file: "Mazzamorello"
+  # Indirizzo del sito pubblicato (lo stesso del colophon)
+  site-url: "https://alessandroperinicom-hash.github.io/mazzamorello-storia-di-un-nome/"
+  # Nel sito, un'icona nella barra laterale scarica l'ePub
+  downloads: [epub]
+  chapters:
+    # Frontespizio (dai dati qui sopra), colophon e Premessa: index.md li include
+    # nell'ordine (v. il commento in index.md); le ancore restano {#colophon} e {#premessa}.
+    - href: index.md
+      text: "Colophon e Premessa"
+    - part: "Accenni"
+      chapters:
+        - 1_Z_accenni.md
+        - 1_M_accenni.md
+        - 1_C_accenni.md
+    - part: 1_Z_commenti.md
+      chapters:
+        - 1_Z1.md
+        - 1_Z1b.md
+    - part: 1_M_commenti.md
+      chapters:
+        - 1_M1.md
+        - 1_M2.md
+        - 1_M3.md
+        - 1_M4.md
+        - 1_M5.md
+        - 1_M6.md
+    - part: 1_C_commenti.md
+      chapters:
+        - 1_C1.md
+        - 1_C2.md
+        - 1_C3.md
+        - 1_C4.md
+        - 1_C5.md
+        - 1_C6.md
+        - 1_Sag1.md
+        - 1_C7.md
+        - 1_C8.md
+        - 1_C9.md
+        - 1_C10.md
+        - 1_C11.md
+        - 1_C12.md
+        - 1_C13.md
+        - 1_C14.md
+        - 1_C15.md
+        - 1_C16.md
+        - 1_C17.md
+        - 1_C18.md
+        - 1_C19.md
+    - part: "Appendici"
+      chapters:
+        - 1_Z_appendice_commenti.md
+        - 1_M_appendice_commenti.md
+        - 1_C_appendice_commenti.md
+        - 1_Z_appendice_documentaria.md
+        - 1_M_appendice_documentaria.md
+        - 1_C_appendice_documentaria.md
+    - part: 1_apparati.md
+      chapters:
+        - 1_apparati_nota_criteri.md
+        - 1_apparati_sigle.md
+        - 1_apparati_copie_digitali.md
+        - 1_apparati_tavola_abbreviazioni.md
+        - 1_apparati_bibliografia.md
+
+# I paragrafi hanno già i loro numeri nel testo: Quarto non ne aggiunge.
+number-sections: false
+
+filters:
+  - rinvii.lua
+
+format:
+  html:
+    date-format: "MMMM YYYY"
+    theme: default
+    css:
+      - deposito.css
+      - fonts.css
+    toc: true
+    toc-depth: 3
+  epub:
+    css:
+      - deposito.css
+      - epub-segni.css
+    # Solo i segni rari, in piccoli estratti dei Noto (v. epub-segni.css): circa 80 KB
+    epub-fonts:
+      - fonts-epub/NotoSerif-Regular.ttf
+      - fonts-epub/NotoSerif-Bold.ttf
+      - fonts-epub/NotoSerif-Italic.ttf
+      - fonts-epub/NotoSerifHebrew-Regular.ttf
+      - fonts-epub/NotoNaskhArabic-Regular.ttf
+      - fonts-epub/NotoSansMath-Regular.ttf
+      - fonts-epub/NotoSansSymbols2-Regular.ttf
+    toc: true
+    toc-depth: 2

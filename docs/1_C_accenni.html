@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Accenni C – Mazzamorello</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./1_Z_commenti.html" rel="next">
+<link href="./1_M_accenni.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-24f3374445e58c38344a12d53d3943ad.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nessun risultato",
+    "search-matching-documents-text": "documenti trovati",
+    "search-copy-link-title": "Copiare il link nella ricerca",
+    "search-hide-matches-text": "Nascondere i risultati aggiuntivi",
+    "search-more-match-text": "ci sono altri risultati in questo documento",
+    "search-more-matches-text": "ulteriori risultati in questo documento",
+    "search-clear-button-title": "Pulire",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancellare",
+    "search-submit-button-title": "Inviare",
+    "search-label": "Ricerca"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="deposito.css">
+<link rel="stylesheet" href="fonts.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Vai al contenuto principale</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra degli strumenti">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./1_Z_accenni.html">Accenni</a></li><li class="breadcrumb-item"><a href="./1_C_accenni.html"><span class="chapter-title">Accenni C</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sito web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Mazzamorello</a> 
+        <div class="sidebar-tools-main">
+    <a href="./Mazzamorello.epub" title="Download ePub" class="quarto-navigation-tool px-1" aria-label="Download ePub"><i class="bi bi-journal"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Ricerca"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Colophon e Premessa</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Accenni</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_Z_accenni.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Accenni Z</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M_accenni.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Accenni M</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C_accenni.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Accenni C</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./1_Z_commenti.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Commenti Z</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Attiva/disattiva sezione: Commenti Z">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_Z1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [Z 1] — <em>Macçamorellum</em></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_Z1b.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [Z 1] b — Olmeto e Casa Mazzamurelli</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./1_M_commenti.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Commenti M</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Attiva/disattiva sezione: Commenti M">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [M 1] — Il tipo Mazzamurelli / Mazzamorelli / Mazzamorello come cognome e soprannome</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [M 2] — Settizonio, <em>Roselmina</em>, 1630</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [M 3] — Piperno, <em>De magicis affectibus</em>, 1634</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M4.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [M 4] — Corradi, <em>Elio Donato romano</em>, 1654</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M5.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [M 5] — «Lò Torracchione, siue lò Mazza morello»</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M6.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [M 6] — Duranti, <em>Gli stratagemmi dell’ingegno</em>, 1679</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./1_C_commenti.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Commenti C</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true" aria-label="Attiva/disattiva sezione: Commenti C">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 1] — Il vicolo dei Mazzamurelli, Roma, 1847-1995</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 2] — I mazzamurelli e i colpi sui muri</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 3] — Le Marche, 1887-1894</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C4.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 4] — Campanelli, <em>Fonetica del dialetto reatino</em>, 1896</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C5.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 5] — Boldrini, <em>Gli spiriti folletti</em>, 1907</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C6.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 6] — Il tipo <em>mazzamurello</em> nei vocabolari dialettali (1920-2008)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_Sag1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [Sag. 1] — I Fatui del Piceno</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C7.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 7] — Mannocchi, <em>Feste, costumanze, superstizioni popolari</em>, 1920</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C8.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 8] — Chini, <em>Le teorie dei romantici intorno al poema epico</em>, 1920</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C9.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 9] — Orzati, <em>Pe’ lle leveta</em>, 1925</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 10] — Falqui, <em>Sintassi</em>, 1936</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 11] — I mazzamorelli del Cadore, 1942 e 2012</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 12] — La «Strenna dei Romanisti», 1945 e 1956</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 13] — «E ni fa mazzamurello»</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 14] — Civinini, <em>La tazzina della Duchessa</em>, 1953</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 15] — Ruzante, <em>Vaccaria</em>, nell’edizione Zorzi–De Bosio, 1954</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 16] — Il libro del comando e i mazzamurelli a San Severino, fra anime disperate e tesori nascosti</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 17] — Di Genova, <em>Generazione anni Venti</em>, 1991: i mazzamurelli dei Cascella</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 18] — Good, <em>Unearthly Disclosure</em>, 2001</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 [C 19] — Sprevengoli e mazzamurelli a Senigallia, fra incubo e anime inquiete</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Appendici</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_Z_appendice_commenti.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendice ai commenti Z</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M_appendice_commenti.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendice ai commenti M</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C_appendice_commenti.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendice ai commenti C</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_Z_appendice_documentaria.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendice documentaria Z</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_M_appendice_documentaria.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendice documentaria M</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_C_appendice_documentaria.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendice documentaria C</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./1_apparati.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Apparati</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Attiva/disattiva sezione: Apparati">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_apparati_nota_criteri.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Nota ai criteri del volume</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_apparati_sigle.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Il sistema delle sigle</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_apparati_copie_digitali.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Nota sulle copie digitali</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_apparati_tavola_abbreviazioni.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Tavola delle abbreviazioni</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1_apparati_bibliografia.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fonti e bibliografia</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Indice</h2>
+   
+  <ul>
+  <li><a href="#acc-c1-a" id="toc-acc-c1-a" class="nav-link active" data-scroll-target="#acc-c1-a">1&nbsp;[C&nbsp;1]&nbsp;a — Roma, 1847</a></li>
+  <li><a href="#acc-c1-b" id="toc-acc-c1-b" class="nav-link" data-scroll-target="#acc-c1-b">1&nbsp;[C&nbsp;1]&nbsp;b — Roma, 1908</a></li>
+  <li><a href="#acc-c1-c" id="toc-acc-c1-c" class="nav-link" data-scroll-target="#acc-c1-c">1&nbsp;[C&nbsp;1]&nbsp;c — Roma, 1945</a></li>
+  <li><a href="#acc-c1-d" id="toc-acc-c1-d" class="nav-link" data-scroll-target="#acc-c1-d">1&nbsp;[C&nbsp;1]&nbsp;d — Roma, 1983</a></li>
+  <li><a href="#acc-c1-e" id="toc-acc-c1-e" class="nav-link" data-scroll-target="#acc-c1-e">1&nbsp;[C&nbsp;1]&nbsp;e — Roma, 1995</a></li>
+  <li><a href="#acc-c2" id="toc-acc-c2" class="nav-link" data-scroll-target="#acc-c2">1&nbsp;[C&nbsp;2] — Fabriano, 1875</a></li>
+  <li><a href="#acc-c3-a" id="toc-acc-c3-a" class="nav-link" data-scroll-target="#acc-c3-a">1&nbsp;[C&nbsp;3]&nbsp;a — Corinaldo, 1887</a></li>
+  <li><a href="#acc-c3-b" id="toc-acc-c3-b" class="nav-link" data-scroll-target="#acc-c3-b">1&nbsp;[C&nbsp;3]&nbsp;b — Appennino marchigiano, 1889</a></li>
+  <li><a href="#acc-c3-c" id="toc-acc-c3-c" class="nav-link" data-scroll-target="#acc-c3-c">1&nbsp;[C&nbsp;3]&nbsp;c — Appennino marchigiano, 1890</a></li>
+  <li><a href="#acc-c3-d" id="toc-acc-c3-d" class="nav-link" data-scroll-target="#acc-c3-d">1&nbsp;[C&nbsp;3]&nbsp;d — Appennino marchigiano, 1894</a></li>
+  <li><a href="#acc-c4" id="toc-acc-c4" class="nav-link" data-scroll-target="#acc-c4">1&nbsp;[C&nbsp;4] — Rieti, 1896</a></li>
+  <li><a href="#acc-c5" id="toc-acc-c5" class="nav-link" data-scroll-target="#acc-c5">1&nbsp;[C&nbsp;5] — Matelica, 1907</a></li>
+  <li><a href="#acc-c6-a" id="toc-acc-c6-a" class="nav-link" data-scroll-target="#acc-c6-a">1&nbsp;[C&nbsp;6]&nbsp;a — Jesi, 1920</a></li>
+  <li><a href="#acc-c6-b" id="toc-acc-c6-b" class="nav-link" data-scroll-target="#acc-c6-b">1&nbsp;[C&nbsp;6]&nbsp;b — Servigliano, 1929</a></li>
+  <li><a href="#acc-c6-c" id="toc-acc-c6-c" class="nav-link" data-scroll-target="#acc-c6-c">1&nbsp;[C&nbsp;6]&nbsp;c — Piceno, 1965</a></li>
+  <li><a href="#acc-c6-d" id="toc-acc-c6-d" class="nav-link" data-scroll-target="#acc-c6-d">1&nbsp;[C&nbsp;6]&nbsp;d — Bravi, 1975</a></li>
+  <li><a href="#acc-c6-e" id="toc-acc-c6-e" class="nav-link" data-scroll-target="#acc-c6-e">1&nbsp;[C&nbsp;6]&nbsp;e — Foligno, 1980</a></li>
+  <li><a href="#acc-c6-f" id="toc-acc-c6-f" class="nav-link" data-scroll-target="#acc-c6-f">1&nbsp;[C&nbsp;6]&nbsp;f — Todi, 1985</a></li>
+  <li><a href="#acc-c6-g" id="toc-acc-c6-g" class="nav-link" data-scroll-target="#acc-c6-g">1&nbsp;[C&nbsp;6]&nbsp;g — Orvietano, 1992</a></li>
+  <li><a href="#acc-c6-h" id="toc-acc-c6-h" class="nav-link" data-scroll-target="#acc-c6-h">1&nbsp;[C&nbsp;6]&nbsp;h — Terni, 2002</a></li>
+  <li><a href="#acc-c6-i" id="toc-acc-c6-i" class="nav-link" data-scroll-target="#acc-c6-i">1&nbsp;[C&nbsp;6]&nbsp;i — Osimo, 2008</a></li>
+  <li><a href="#acc-c7-a" id="toc-acc-c7-a" class="nav-link" data-scroll-target="#acc-c7-a">1&nbsp;[C&nbsp;7]&nbsp;a — Circondario di Fermo, 1920</a></li>
+  <li><a href="#acc-c7-b" id="toc-acc-c7-b" class="nav-link" data-scroll-target="#acc-c7-b">1&nbsp;[C&nbsp;7]&nbsp;b — Circondario di Fermo, 1920</a></li>
+  <li><a href="#acc-c8" id="toc-acc-c8" class="nav-link" data-scroll-target="#acc-c8">1&nbsp;[C&nbsp;8] — Chini, 1920</a></li>
+  <li><a href="#acc-c9" id="toc-acc-c9" class="nav-link" data-scroll-target="#acc-c9">1&nbsp;[C&nbsp;9] — Tivoli, 1925</a></li>
+  <li><a href="#acc-c10" id="toc-acc-c10" class="nav-link" data-scroll-target="#acc-c10">1&nbsp;[C&nbsp;10] — Falqui, 1936</a></li>
+  <li><a href="#acc-c11-a" id="toc-acc-c11-a" class="nav-link" data-scroll-target="#acc-c11-a">1&nbsp;[C&nbsp;11]&nbsp;a — Cadore, 1942</a></li>
+  <li><a href="#acc-c11-b" id="toc-acc-c11-b" class="nav-link" data-scroll-target="#acc-c11-b">1&nbsp;[C&nbsp;11]&nbsp;b — Cadore, 2012</a></li>
+  <li><a href="#acc-c12-a" id="toc-acc-c12-a" class="nav-link" data-scroll-target="#acc-c12-a">1&nbsp;[C&nbsp;12]&nbsp;a — Roma, 1945</a></li>
+  <li><a href="#acc-c12-b" id="toc-acc-c12-b" class="nav-link" data-scroll-target="#acc-c12-b">1&nbsp;[C&nbsp;12]&nbsp;b — Roma, 1956</a></li>
+  <li><a href="#acc-c13-a" id="toc-acc-c13-a" class="nav-link" data-scroll-target="#acc-c13-a">1&nbsp;[C&nbsp;13]&nbsp;a — Livorno, 1950</a></li>
+  <li><a href="#acc-c13-b" id="toc-acc-c13-b" class="nav-link" data-scroll-target="#acc-c13-b">1&nbsp;[C&nbsp;13]&nbsp;b — Livorno, 1956</a></li>
+  <li><a href="#acc-c14" id="toc-acc-c14" class="nav-link" data-scroll-target="#acc-c14">1&nbsp;[C&nbsp;14] — Roma, 1953</a></li>
+  <li><a href="#acc-c15" id="toc-acc-c15" class="nav-link" data-scroll-target="#acc-c15">1&nbsp;[C&nbsp;15] — Padova, 1954</a></li>
+  <li><a href="#acc-c16-a" id="toc-acc-c16-a" class="nav-link" data-scroll-target="#acc-c16-a">1&nbsp;[C&nbsp;16]&nbsp;a — San Severino Marche, 1972-1973</a></li>
+  <li><a href="#acc-c16-b" id="toc-acc-c16-b" class="nav-link" data-scroll-target="#acc-c16-b">1&nbsp;[C&nbsp;16]&nbsp;b — San Severino Marche, 1972-1973</a></li>
+  <li><a href="#acc-c17" id="toc-acc-c17" class="nav-link" data-scroll-target="#acc-c17">1&nbsp;[C&nbsp;17] — Roma, 1991</a></li>
+  <li><a href="#acc-c18" id="toc-acc-c18" class="nav-link" data-scroll-target="#acc-c18">1&nbsp;[C&nbsp;18] — Pretare, 2001</a></li>
+  <li><a href="#acc-c19-a" id="toc-acc-c19-a" class="nav-link" data-scroll-target="#acc-c19-a">1&nbsp;[C&nbsp;19]&nbsp;a — Senigallia, 2009</a></li>
+  <li><a href="#acc-c19-b" id="toc-acc-c19-b" class="nav-link" data-scroll-target="#acc-c19-b">1&nbsp;[C&nbsp;19]&nbsp;b — Senigallia, 2009</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./1_Z_accenni.html">Accenni</a></li><li class="breadcrumb-item"><a href="./1_C_accenni.html"><span class="chapter-title">Accenni C</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="acc-c" class="quarto-section-identifier"><span class="chapter-title">Accenni C</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Nota.</strong> Gli accenni sono resi in italiano moderno, salvo quelli di <a href="1_C13.html#c13">1&nbsp;[C&nbsp;13]</a>, <a href="1_C16.html#c16">1&nbsp;[C&nbsp;16]</a> e <a href="1_C19.html#c19">1&nbsp;[C&nbsp;19]</a>, che riportano il testo della fonte, come dichiarano i loro commenti. Le forme del tipo sono quelle della fonte.</p>
+<section id="acc-c1-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c1-a">1&nbsp;[C&nbsp;1]&nbsp;a — Roma, 1847</h2>
+<p>Perciò era temuto ed evitato da tutti per la paura che suscitava, e ognuno cercava di non passare in quel luogo, perché si credeva che fosse abitato dai demoni, cioè dai mazzamurelli, termine che nel dialetto romanesco significa appunto demoni.</p>
+<p>Rufini 1847, p.&nbsp;130</p>
+</section>
+<section id="acc-c1-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c1-b">1&nbsp;[C&nbsp;1]&nbsp;b — Roma, 1908</h2>
+<p>Al vicolo dei Mazzamurelli, in tempi antichissimi, viveva un mago che parlava a tu per tu con il diavolo ogni volta che gli girava: insomma, era un altro Cagliostro in carne e ossa. In quel vicolo, per via della paura che incuteva quel mago, non passava più nessuno; e per questo gli è rimasto il nome di «Mazzamurelli», che starebbe a significare vicolo degli spiriti folletti (Gesù Maria!) o dei diavoletti che dir si voglia.</p>
+<p>Zanazzo 1908, p.&nbsp;277</p>
+</section>
+<section id="acc-c1-c" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c1-c">1&nbsp;[C&nbsp;1]&nbsp;c — Roma, 1945</h2>
+<p>A Trastevere, vicino alla chiesa di San Crisogono, esisteva un piccolo vicolo chiamato popolarmente «Vicolo de’ Mazzamurelli», perché, a quanto si diceva, vi si trovava una casa ritenuta abitata dagli spiriti.</p>
+<p>Chiappini 1945, p.&nbsp;196</p>
+</section>
+<section id="acc-c1-d" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c1-d">1&nbsp;[C&nbsp;1]&nbsp;d — Roma, 1983</h2>
+<p>Ai mazzamurelli è dedicata una strada, un vicolo di Trastevere: sono folletti birboni che, d’inverno, soffiano nei camini, tirano coperte e lenzuola e strisciano le ciabatte per la stanza …</p>
+<p>Buongiorno 1983, p.&nbsp;53</p>
+</section>
+<section id="acc-c1-e" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c1-e">1&nbsp;[C&nbsp;1]&nbsp;e — Roma, 1995</h2>
+<p>Un vicolo di Trastevere ha preso ufficialmente il nome di Mazzamurello perché, a dire della gente, per quel vicolo si sentiva spesso passare un diavoletto dal cappuccio rosso, che metteva tutto a soqquadro provocando chiasso e spavento (il nome romanesco è probabilmente contratto da <em>mazza</em> ‘bacchetta’ e <em>mmurello</em> ‘tamburello’).</p>
+<p>«Cultura e scuola» 1995, p.&nbsp;129</p>
+</section>
+<section id="acc-c2" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c2">1&nbsp;[C&nbsp;2] — Fabriano, 1875</h2>
+<p>Il termine <em>mazzamurelli</em> deriva dal fatto che questi spiriti inquieti, secondo una credenza popolare piuttosto ingenua, durante la notte battano sui muri.</p>
+<p>Marcoaldi 1875, p.&nbsp;81</p>
+</section>
+<section id="acc-c3-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c3-a">1&nbsp;[C&nbsp;3]&nbsp;a — Corinaldo, 1887</h2>
+<p>A questo proposito mi fu raccontato che, in una splendida villa ormai disabitata da qualche tempo, situata in una piacevole posizione poco distante da Corinaldo, si erano stabiliti i Mazzamurelli.</p>
+<p>Valeri 1887, p.&nbsp;255</p>
+</section>
+<section id="acc-c3-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c3-b">1&nbsp;[C&nbsp;3]&nbsp;b — Appennino marchigiano, 1889</h2>
+<p>La gente dice che in questa bella casa si siano annidati i mazzamurelli; e non crediate, signora mia, che sia impossibile: potrebbe anche essere vero, perché sul far della sera si sentono sempre tre colpi battuti sul trave centrale della casa.</p>
+<p>Pigorini-Beri 1889, p.&nbsp;44</p>
+</section>
+<section id="acc-c3-c" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c3-c">1&nbsp;[C&nbsp;3]&nbsp;c — Appennino marchigiano, 1890</h2>
+<p>Gli spiriti leggeri, i mazzamurelli, dopo la prima ora della notte si fanno sentire soprattutto dalle donne che si trovano sole in casa a filare.</p>
+<p>Pigorini-Beri 1890, p.&nbsp;15</p>
+</section>
+<section id="acc-c3-d" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c3-d">1&nbsp;[C&nbsp;3]&nbsp;d — Appennino marchigiano, 1894</h2>
+<p>… e pensava inoltre che, con un centinaio di messe da trenta soldi, le anime si sarebbero calmate e i mazzamurelli avrebbero smesso di battere sul trave principale della casa.</p>
+<p>Quei colpi spaventavano molto Venanzina, che filava insieme alla moglie e alla figlia del sagrestano e che non aveva mai saputo pronunciare in tempo la formula: «Che cosa vuoi, dalla parte di Dio?»</p>
+<p>Pigorini-Beri 1894, p.&nbsp;142</p>
+</section>
+<section id="acc-c4" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c4">1&nbsp;[C&nbsp;4] — Rieti, 1896</h2>
+<p>E certi topi, che correvano un po’ giù e un po’ su,<br>
+Facevano peggio dei mazzamurelli.</p>
+<p>Campanelli 1896, p.&nbsp;191</p>
+</section>
+<section id="acc-c5" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c5">1&nbsp;[C&nbsp;5] — Matelica, 1907</h2>
+<p>… domandategli degli spiriti folletti — i mazzamurelli, chiamati così perché battono sui muri — ed egli, facendosi improvvisamente serio, vi dirà che questa è tutta un’altra faccenda …</p>
+<p>Boldrini 1907, p.&nbsp;519</p>
+</section>
+<section id="acc-c6-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-a">1&nbsp;[C&nbsp;6]&nbsp;a — Jesi, 1920</h2>
+<p><em>Mazzamurello</em>, ‘folletto, spirito’</p>
+<p>Gatti 1920, p.&nbsp;225</p>
+</section>
+<section id="acc-c6-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-b">1&nbsp;[C&nbsp;6]&nbsp;b — Servigliano, 1929</h2>
+<p><em>mazzamorellu</em>, ‘fantasma’</p>
+<p>Camilli 1929, p.&nbsp;258</p>
+</section>
+<section id="acc-c6-c" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-c">1&nbsp;[C&nbsp;6]&nbsp;c — Piceno, 1965</h2>
+<p><em>mazzamorellu</em>, ‘fantasma’</p>
+<p>Egidi 1965, p.&nbsp;123</p>
+</section>
+<section id="acc-c6-d" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-d">1&nbsp;[C&nbsp;6]&nbsp;d — Bravi, 1975</h2>
+<p><em>Mazzamurelli</em> … riferibile a folletti degli acquitrini</p>
+<p>Bravi 1975, p.&nbsp;103</p>
+</section>
+<section id="acc-c6-e" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-e">1&nbsp;[C&nbsp;6]&nbsp;e — Foligno, 1980</h2>
+<p><em>mazzamurẹ̀llu</em>, ‘fantasma’</p>
+<p>Bruschi 1980, p.&nbsp;215</p>
+</section>
+<section id="acc-c6-f" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-f">1&nbsp;[C&nbsp;6]&nbsp;f — Todi, 1985</h2>
+<p><em>mazzamorèllo</em>, ‘incubo’</p>
+<p>Mancini 1985, p.&nbsp;110</p>
+</section>
+<section id="acc-c6-g" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-g">1&nbsp;[C&nbsp;6]&nbsp;g — Orvietano, 1992</h2>
+<p><em>mazzamorèllo</em>, 1. ‘incubo’; 2. ‘forte mulinello d’aria’</p>
+<p>Mattesini–Ugoccioni 1992, s.v.&nbsp;<em>mazzamorèllo</em></p>
+</section>
+<section id="acc-c6-h" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-h">1&nbsp;[C&nbsp;6]&nbsp;h — Terni, 2002</h2>
+<p><em>mazzamurellu</em>, ‘spirito, folletto’</p>
+<p>Frontini 2002, s.v.&nbsp;<em>mazzamurellu</em></p>
+</section>
+<section id="acc-c6-i" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c6-i">1&nbsp;[C&nbsp;6]&nbsp;i — Osimo, 2008</h2>
+<p><em>mazzamurellu</em>, ‘fantasma’</p>
+<p>Morroni 2008, s.v.&nbsp;<em>mazzamurellu</em></p>
+</section>
+<section id="acc-c7-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c7-a">1&nbsp;[C&nbsp;7]&nbsp;a — Circondario di Fermo, 1920</h2>
+<p>… che durante la notte veniate avvertito della presenza di una fortuna vicina. «E da chi arriva questo avvertimento?», domandai un giorno al contadino con cui stavo parlando dell’argomento. «Dai mazzamurelli», mi rispose, cioè dagli spiriti folletti.</p>
+<p>Mannocchi 1920, p.&nbsp;78</p>
+</section>
+<section id="acc-c7-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c7-b">1&nbsp;[C&nbsp;7]&nbsp;b — Circondario di Fermo, 1920</h2>
+<p>Ma chi sono questi emissari? Sono i mazzamorelli, cioè spiriti folletti che talvolta entrano nel corpo delle persone, ne avvelenano l’anima, le rendono tristi, instillano in loro l’invidia e si servono di questo grave vizio per danneggiare gli altri.</p>
+<p>Mannocchi 1920, pp.&nbsp;123-124</p>
+</section>
+<section id="acc-c8" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c8">1&nbsp;[C&nbsp;8] — Chini, 1920</h2>
+<p>E se l’Umanesimo e il Rinascimento, desiderosi di far rivivere tutto il mondo antico, riportarono in vita Venere e gli amori pagani, in seguito arrivarono il Concilio di Trento, la reazione cattolica e il pietismo, che seppellirono nuovamente, nelle cieche favisse, malamente riaperte, la grande diavolessa e i suoi mazzamorelli.</p>
+<p>Chini 1920, p.&nbsp;11</p>
+</section>
+<section id="acc-c9" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c9">1&nbsp;[C&nbsp;9] — Tivoli, 1925</h2>
+<p>E due mazzamorelli, zitti zitti, guardano le gambe a una ragazza.</p>
+<p>Orzati 1925, p.&nbsp;256</p>
+</section>
+<section id="acc-c10" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c10">1&nbsp;[C&nbsp;10] — Falqui, 1936</h2>
+<p>… alcuni mazzamorelli, sbucati come funghi velenosi dopo l’acquazzone delle ultime polemiche …</p>
+<p>Falqui 1936, p.&nbsp;30</p>
+</section>
+<section id="acc-c11-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c11-a">1&nbsp;[C&nbsp;11]&nbsp;a — Cadore, 1942</h2>
+<p>«E che cosa sono i mazzamorelli?», domanda l’altro. «Sono gli spiriti dei bambini morti prima del tempo.»</p>
+<p>D’Orazio 1942, p.&nbsp;3</p>
+</section>
+<section id="acc-c11-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c11-b">1&nbsp;[C&nbsp;11]&nbsp;b — Cadore, 2012</h2>
+<p>Per anni la maledizione fece sì che i bambini morissero ancora prima di nascere. I loro feti si trasformavano nei mazzamorelli, nugoli di neve destinati a sciogliersi con l’arrivo della primavera …</p>
+<p>Camuri 2012, p.&nbsp;316</p>
+</section>
+<section id="acc-c12-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c12-a">1&nbsp;[C&nbsp;12]&nbsp;a — Roma, 1945</h2>
+<p>Il Mazzamurello era pure un gioco molto divertente, anche se non c’era da guadagnare granché.</p>
+<p>Lizzani 1945, p.&nbsp;115</p>
+</section>
+<section id="acc-c12-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c12-b">1&nbsp;[C&nbsp;12]&nbsp;b — Roma, 1956</h2>
+<p>I mazzamurelli sono dispettosi e permalosi, e ricordo che, quando ero ragazzo, mi divertivo ad ascoltare i racconti dei dispetti che questi folletti vestiti di rosso facevano, accompagnandosi con il suono del tamburello, sia di notte sia di giorno.</p>
+<p>Clemente 1956, p.&nbsp;142</p>
+</section>
+<section id="acc-c13-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c13-a">1&nbsp;[C&nbsp;13]&nbsp;a — Livorno, 1950</h2>
+<p>… Mangia troppo! e ni fa mazzamurello …</p>
+<p>Ben David 1950, p.&nbsp;133</p>
+</section>
+<section id="acc-c13-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c13-b">1&nbsp;[C&nbsp;13]&nbsp;b — Livorno, 1956</h2>
+<p>… Dopo aḥlàto, me fa mazzamurello<br>
+Se m’arabbio? …</p>
+<p>Bedarida 1956, p.&nbsp;30</p>
+</section>
+<section id="acc-c14" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c14">1&nbsp;[C&nbsp;14] — Roma, 1953</h2>
+<p>Nessuno in casa si ricorda bene che fine abbia fatto quella storica tazzina. Forse era fatata e l’hanno presa davvero i mazzamurelli — gli spiritelli burloni delle vecchie case abruzzesi — per nasconderla chissà dove.</p>
+<p>Civinini 1953, p.&nbsp;3</p>
+</section>
+<section id="acc-c15" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c15">1&nbsp;[C&nbsp;15] — Padova, 1954</h2>
+<p>… quel che noi chiamiamo il mazzamurello, il fantasma, e lui vi ha detto che è uno spirito soffietto …</p>
+<p>Beolco 1954, p.&nbsp;9</p>
+</section>
+<section id="acc-c16-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c16-a">1&nbsp;[C&nbsp;16]&nbsp;a — San Severino Marche, 1972-1973</h2>
+<p>I mazzamurelli sono le anime dei morti o sono i diavoli?</p>
+<p>Domizi: Gli spiriti. Tutte le anime disperate. Quello che glie commanna…Dice che quilli che c’ha lu livru del commanno, quando lu òvre (apre) glie se ’ddossa tutti: «Che me commanni, che me commanni, che me commanni?».</p>
+<p>Bellabarba 1997, p.&nbsp;372</p>
+</section>
+<section id="acc-c16-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c16-b">1&nbsp;[C&nbsp;16]&nbsp;b — San Severino Marche, 1972-1973</h2>
+<p>Questi sarebbero i mazzamurelli?</p>
+<p>Domizi: E’ chiamati i mazzamurelli. Dopo c’è anche gli spiriti, l’anime che ppena. …</p>
+<p>Bellabarba 1997, p.&nbsp;372</p>
+</section>
+<section id="acc-c17" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c17">1&nbsp;[C&nbsp;17] — Roma, 1991</h2>
+<p>Sotto sotto, speravo che la gente comprasse i mazzamurelli proprio per scongiurare il malocchio.</p>
+<p>Pietro Cascella, in Di Genova 1991, p.&nbsp;151</p>
+</section>
+<section id="acc-c18" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c18">1&nbsp;[C&nbsp;18] — Pretare, 2001</h2>
+<p>In base alle leggende del luogo, i mazzamorelli sono identificati come piccoli esseri abitanti del sottobosco. Secondo i racconti popolari, ciascuno di essi è armato di un bastone, utilizzato per percuotere chiunque cerchi di sottrargli il proprio «pendolo» ricolmo d’oro.</p>
+<p>Caponi, in Good 2001, p.&nbsp;179</p>
+</section>
+<section id="acc-c19-a" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c19-a">1&nbsp;[C&nbsp;19]&nbsp;a — Senigallia, 2009</h2>
+<p>I Mazzamurelli sono i più misteriosi e si sa veramente molto poco: esserini simpatici, timidi e diffidenti, vivono in luoghi remoti e circondati dal più fitto mistero.</p>
+<p>Nardini 2009, pp.&nbsp;24-25</p>
+</section>
+<section id="acc-c19-b" class="level2">
+<h2 class="anchored" data-anchor-id="acc-c19-b">1&nbsp;[C&nbsp;19]&nbsp;b — Senigallia, 2009</h2>
+<p>Il confine tra Sprevengoli e Mazzamurelli è labilissimo, per cui i nomi sono intercambiabili.</p>
+<p>Nardini 2009, p.&nbsp;48</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiato!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiato!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/alessandroperinicom-hash\.github\.io\/mazzamorello-storia-di-un-nome\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Codice scorrevole","output":"Uscita scorrevole"};
+  </script>
+<nav class="page-navigation" aria-label="Pagina">
+  <div class="nav-page nav-page-previous">
+      <a href="./1_M_accenni.html" class="pagination-link" aria-label="Accenni M">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Accenni M</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./1_Z_commenti.html" class="pagination-link" aria-label="Commenti Z">
+        <span class="nav-page-text">Commenti Z</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

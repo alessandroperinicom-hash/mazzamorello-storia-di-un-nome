@@ -1,0 +1,17 @@
+Caratteri del sito (non dell'ePub)
+
+mazzamorello-testo*.woff2
+  Derivati da Merriweather 2.100 (Google Fonts, carattere variabile), © The Merriweather
+  Project Authors, licenza SIL Open Font License 1.1 (OFL-Merriweather.txt).
+  Ridotti ai caratteri del volume e all'asse del peso (300-900), larghezza e corpo ottico
+  fissati ai valori predefiniti. Poiché la licenza riserva il nome «Merriweather» al carattere
+  originale, la versione ridotta si chiama «Mazzamorello Testo».
+
+noto-*.woff2
+  Noto Serif, Noto Sans Math, Noto Sans Symbols 2, Noto Serif Hebrew, Noto Naskh Arabic,
+  © The Noto Project Authors, licenza SIL Open Font License 1.1 (OFL-Noto.txt).
+  Ridotti ai soli segni del volume che Merriweather non ha (greco, ebraico, arabo,
+  abbreviazioni medievali, ✔ ✘ └ ✠ → ⟨ ⟩).
+
+Se un testo nuovo introduce caratteri che qui mancano, il browser li prende da Georgia
+o dal carattere di sistema: nessun segno va perduto.

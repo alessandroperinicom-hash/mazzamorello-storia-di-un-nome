@@ -1,0 +1,23 @@
+/* fonts.css — solo per il sito (format: html). deposito.css resta invariato.
+   Carica i caratteri del foglio di stile dalla cartella fonts/, perché chi legge
+   il sito non deve averli installati. «Mazzamorello Testo» è Merriweather ridotto ai
+   caratteri del volume e rinominato come chiede la sua licenza (fonts/LEGGIMI-caratteri.txt). */
+
+@font-face { font-family: "Mazzamorello Testo"; src: url("fonts/mazzamorello-testo.woff2") format("woff2");
+  font-weight: 300 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mazzamorello Testo"; src: url("fonts/mazzamorello-testo-italic.woff2") format("woff2");
+  font-weight: 300 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Noto Serif"; src: url("fonts/noto-serif.woff2") format("woff2");
+  font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Noto Serif"; src: url("fonts/noto-serif-italic.woff2") format("woff2");
+  font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Noto Sans Math"; src: url("fonts/noto-sans-math.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Noto Sans Symbols 2"; src: url("fonts/noto-sans-symbols-2.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Noto Serif Hebrew"; src: url("fonts/noto-serif-hebrew.woff2") format("woff2");
+  font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Noto Naskh Arabic"; src: url("fonts/noto-naskh-arabic.woff2") format("woff2");
+  font-weight: 400 700; font-display: swap; }
+
+/* la stessa sequenza di deposito.css, con il carattere del sito in testa */
+body { font-family: "Mazzamorello Testo", Merriweather, "Noto Serif", "Noto Sans Math", "Noto Sans Symbols 2",
+  "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif; }

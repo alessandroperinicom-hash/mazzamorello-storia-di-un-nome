@@ -1,0 +1,20 @@
+/* epub-segni.css — solo per l'ePub. deposito.css resta invariato.
+   Nell'ePub non si incorpora il carattere del testo: lo sceglie il lettore.
+   Si incorporano soltanto piccoli estratti dei Noto con i segni rari del volume (greco,
+   ebraico, arabo, abbreviazioni medievali, ✔ ✘ └ ✠ → ⟨ ⟩), messi in fondo alla sequenza:
+   il lettore li usa solo per i segni che i suoi caratteri non hanno. */
+
+@font-face { font-family: "Segni Serif"; src: url("../fonts/NotoSerif-Regular.ttf"); font-weight: normal; font-style: normal; }
+@font-face { font-family: "Segni Serif"; src: url("../fonts/NotoSerif-Bold.ttf"); font-weight: bold; font-style: normal; }
+@font-face { font-family: "Segni Serif"; src: url("../fonts/NotoSerif-Italic.ttf"); font-weight: normal; font-style: italic; }
+@font-face { font-family: "Segni Ebraico"; src: url("../fonts/NotoSerifHebrew-Regular.ttf"); }
+@font-face { font-family: "Segni Arabo"; src: url("../fonts/NotoNaskhArabic-Regular.ttf"); }
+@font-face { font-family: "Segni Matematici"; src: url("../fonts/NotoSansMath-Regular.ttf"); }
+@font-face { font-family: "Segni Simboli"; src: url("../fonts/NotoSansSymbols2-Regular.ttf"); }
+
+body { font-family: Merriweather, "Noto Serif", "Noto Sans Math", "Noto Sans Symbols 2", "Noto Serif Hebrew",
+  "Noto Naskh Arabic", Georgia, serif, "Segni Serif", "Segni Matematici", "Segni Simboli"; }
+:lang(grc) { font-family: Merriweather, "Noto Serif", Georgia, serif, "Segni Serif"; }
+:lang(he) { font-family: "Noto Serif Hebrew", "Segni Ebraico", serif; }
+:lang(ar) { font-family: "Noto Naskh Arabic", "Segni Arabo", serif; }
+.diplomatica { font-family: "Noto Serif", Georgia, serif, "Segni Serif"; }
